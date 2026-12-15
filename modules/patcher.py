@@ -34,7 +34,7 @@ private_key = int.from_bytes(
 )
 
 def create_license_data():
-    start_date = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+    start_date = (datetime.now() - timedelta(days=1)).strftime("%Y-%m-%d %H:%M:%S")
     end_date = (datetime.now() + timedelta(days=365 * 10)).strftime("%Y-%m-%d %H:%M:%S")
     
     return {
